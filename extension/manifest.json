@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "YiboCreatorHub · 本机同步",
+  "version": "0.1.0",
+  "description": "定时读取四个创作者后台的可见统计，仅发送到本机 YiboCreatorHub。点击图标立即同步。",
+  "permissions": [
+    "alarms",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://authors.curseforge.com/*",
+    "https://addons.wago.io/*",
+    "https://creator.newbeebox.com/*",
+    "https://partner.microsoft.com/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_title": "立即同步到 YiboCreatorHub"
+  }
+}

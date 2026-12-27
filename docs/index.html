@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YiboCreatorHub · Windows dashboard for addon authors</title>
+<meta name="description" content="A personal Windows dashboard for tracking World of Warcraft addon downloads, rewards and feedback across platforms.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="./"><span>Y</span> YiboCreatorHub</a>
+<nav><a href="#api">API plans</a><a href="https://github.com/datouluobo/YiboCreatorHub/blob/main/README.zh-CN.md" lang="zh-CN">中文</a><a href="https://github.com/datouluobo/YiboCreatorHub">GitHub ↗</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+<div><p class="label">Windows · v0.1.1</p>
+<h1>How are my addons doing?</h1>
+<p>YiboCreatorHub brings downloads, rewards and feedback into one Windows app. I built it to follow my World of Warcraft addons across CurseForge, Wago and NewBeeBox.</p>
+<a class="cta" href="https://github.com/datouluobo/YiboCreatorHub#build-and-run">Build from source →</a></div>
+<figure><a href="dashboard.png"><img width="1960" height="1220" src="dashboard.png" alt="Chinese desktop dashboard with download rankings, reward balances and four report sources"></a>
+<figcaption>Desktop preview with sample data · Select to enlarge</figcaption></figure>
+</section>
+<section class="row"><h2>What I check each day</h2><div>
+<p>I compare each addon's download rank, check for new feedback and review earnings. A separate Microsoft Store report tracks YiboClock installs and conversion.</p>
+<p>The dashboard labels each reporting period and shows the last successful update. Daily snapshots stay on the computer in SQLite.</p>
+</div></section>
+<section class="row" id="api"><h2>CurseForge API plans</h2><div>
+<p>Today the application reads reports through a Chrome extension using my signed-in browser. I’m seeking read-only API access to check metadata and download counts for my own projects roughly once an hour.</p>
+<p>The proposed reader would display the results locally. Saving daily totals from the API would require written permission. YiboCreatorHub does not download or redistribute addon files.</p>
+<a href="https://github.com/datouluobo/YiboCreatorHub/blob/main/docs/API.md">Read the data access and privacy notes →</a>
+</div></section>
+</main>
+<footer class="wrap"><span>A personal project by <a href="https://github.com/datouluobo">datouluobo</a></span><a href="https://www.curseforge.com/members/datouluobo/projects">My CurseForge addons ↗</a></footer>
+</body></html>
